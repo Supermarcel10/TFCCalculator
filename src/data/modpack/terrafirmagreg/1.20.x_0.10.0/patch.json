@@ -1,0 +1,1016 @@
+{
+  "base": "1.20.x_0.9.x",
+  "minerals": {
+    "bismuth": {
+      "upsert": [
+        {
+          "name": "Normal Bismuthinite",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Bismuthinite",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Bismuthinite",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Raw Bismuth",
+        "Rich Raw Bismuth",
+        "Poor Raw Bismuth",
+        "Impure Pile of Bismuth Dust",
+        "Crushed Bismuth Ore"
+      ],
+      "order": [
+        "Normal Bismuthinite",
+        "Rich Bismuthinite",
+        "Poor Bismuthinite",
+        "Tiny Pile of Bismuth Dust",
+        "Small Pile of Bismuth Dust"
+      ]
+    },
+    "black_steel": {
+      "remove": [
+        "Black Steel Dust"
+      ]
+    },
+    "blue_steel": {
+      "remove": [
+        "Blue Steel Dust"
+      ]
+    },
+    "copper": {
+      "upsert": [
+        {
+          "name": "Normal Tetrahedrite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Tetrahedrite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Tetrahedrite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Normal Native Copper",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Native Copper",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Native Copper",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Normal Malachite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Malachite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Malachite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Bornite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Bornite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Bornite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Bornite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Bornite Dust",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Bornite Dust",
+          "yield": 129,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Chalcocite",
+          "yield": 33,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Chalcocite",
+          "yield": 45,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Chalcocite",
+          "yield": 22,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Chalcocite Dust",
+          "yield": 14,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Chalcocite Dust",
+          "yield": 33,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Chalcocite Dust",
+          "yield": 136,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Raw Tetrahedrite",
+        "Rich Raw Tetrahedrite",
+        "Poor Raw Tetrahedrite",
+        "Impure Pile of Tetrahedrite Dust",
+        "Crushed Tetrahedrite Ore",
+        "Raw Copper",
+        "Rich Raw Copper",
+        "Poor Raw Copper",
+        "Impure Pile of Copper Dust",
+        "Crushed Copper Ore",
+        "Impure Pile of Chalcopyrite Dust",
+        "Crushed Chalcopyrite Ore",
+        "Raw Malachite",
+        "Rich Raw Malachite",
+        "Poor Raw Malachite",
+        "Impure Pile of Malachite Dust",
+        "Crushed Malachite Ore"
+      ],
+      "order": [
+        "Normal Tetrahedrite",
+        "Rich Tetrahedrite",
+        "Poor Tetrahedrite",
+        "Tiny Pile of Tetrahedrite Dust",
+        "Small Pile of Tetrahedrite Dust",
+        "Tetrahedrite Dust",
+        "Normal Native Copper",
+        "Rich Native Copper",
+        "Poor Native Copper",
+        "Tiny Pile of Copper Dust",
+        "Small Pile of Copper Dust",
+        "Raw Chalcopyrite",
+        "Rich Raw Chalcopyrite",
+        "Poor Raw Chalcopyrite",
+        "Tiny Pile of Chalcopyrite Dust",
+        "Small Pile of Chalcopyrite Dust",
+        "Chalcopyrite Dust",
+        "Normal Malachite",
+        "Rich Malachite",
+        "Poor Malachite",
+        "Tiny Pile of Malachite Dust",
+        "Small Pile of Malachite Dust",
+        "Malachite Dust",
+        "Raw Bornite",
+        "Rich Raw Bornite",
+        "Poor Raw Bornite",
+        "Tiny Pile of Bornite Dust",
+        "Small Pile of Bornite Dust",
+        "Bornite Dust",
+        "Raw Chalcocite",
+        "Rich Raw Chalcocite",
+        "Poor Raw Chalcocite",
+        "Tiny Pile of Chalcocite Dust",
+        "Small Pile of Chalcocite Dust",
+        "Chalcocite Dust"
+      ]
+    },
+    "gold": {
+      "upsert": [
+        {
+          "name": "Normal Native Gold",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Native Gold",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Native Gold",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Raw Gold",
+        "Rich Raw Gold",
+        "Poor Raw Gold",
+        "Impure Pile of Gold Dust",
+        "Crushed Gold Ore"
+      ],
+      "order": [
+        "Normal Native Gold",
+        "Rich Native Gold",
+        "Poor Native Gold",
+        "Tiny Pile of Gold Dust",
+        "Small Pile of Gold Dust"
+      ]
+    },
+    "iron": {
+      "upsert": [
+        {
+          "name": "Normal Hematite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Rich Hematite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Poor Hematite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Normal Limonite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Rich Limonite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Poor Limonite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Yellow Limonite Dust",
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery"
+          ]
+        },
+        {
+          "name": "Normal Magnetite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Rich Magnetite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Poor Magnetite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Magnetite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Small Pile of Magnetite Dust",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Magnetite Dust",
+          "yield": 129,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Raw Granitic Mineral Sand",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Rich Raw Granitic Mineral Sand",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Poor Raw Granitic Mineral Sand",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Granitic Mineral Sand",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Small Pile of Granitic Mineral Sand",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Granitic Mineral Sand",
+          "yield": 129,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Raw Basaltic Mineral Sand",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Rich Raw Basaltic Mineral Sand",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Poor Raw Basaltic Mineral Sand",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Basaltic Mineral Sand",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Small Pile of Basaltic Mineral Sand",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Basaltic Mineral Sand",
+          "yield": 129,
+          "uses": [
+            "vessel",
+            "bloomery",
+            "crucible",
+            "blast_furnace"
+          ]
+        }
+      ],
+      "remove": [
+        "Impure Pile of Iron Dust",
+        "Crushed Iron Ore",
+        "Wrought Iron Dust",
+        "Raw Hematite",
+        "Rich Raw Hematite",
+        "Poor Raw Hematite",
+        "Impure Pile of Hematite Dust",
+        "Crushed Hematite Ore",
+        "Impure Pile of Pyrite Dust",
+        "Crushed Pyrite Ore",
+        "Impure Pile of Goethite Dust",
+        "Crushed Goethite Ore",
+        "Raw Yellow Limonite",
+        "Rich Raw Yellow Limonite",
+        "Poor Raw Yellow Limonite",
+        "Impure Pile of Yellow Limonite Dust",
+        "Crushed Yellow Limonite Ore"
+      ],
+      "order": [
+        "Raw Iron",
+        "Rich Raw Iron",
+        "Poor Raw Iron",
+        "Tiny Pile of Iron Dust",
+        "Small Pile of Iron Dust",
+        "Tiny Pile of Wrought Iron Dust",
+        "Small Pile of Wrought Iron Dust",
+        "Normal Hematite",
+        "Rich Hematite",
+        "Poor Hematite",
+        "Tiny Pile of Hematite Dust",
+        "Small Pile of Hematite Dust",
+        "Hematite Dust",
+        "Raw Pyrite",
+        "Rich Raw Pyrite",
+        "Poor Raw Pyrite",
+        "Tiny Pile of Pyrite Dust",
+        "Small Pile of Pyrite Dust",
+        "Pyrite Dust",
+        "Raw Goethite",
+        "Rich Raw Goethite",
+        "Poor Raw Goethite",
+        "Tiny Pile of Goethite Dust",
+        "Small Pile of Goethite Dust",
+        "Goethite Dust",
+        "Normal Limonite",
+        "Rich Limonite",
+        "Poor Limonite",
+        "Tiny Pile of Yellow Limonite Dust",
+        "Small Pile of Yellow Limonite Dust",
+        "Yellow Limonite Dust",
+        "Normal Magnetite",
+        "Rich Magnetite",
+        "Poor Magnetite",
+        "Tiny Pile of Magnetite Dust",
+        "Small Pile of Magnetite Dust",
+        "Magnetite Dust",
+        "Raw Granitic Mineral Sand",
+        "Rich Raw Granitic Mineral Sand",
+        "Poor Raw Granitic Mineral Sand",
+        "Tiny Pile of Granitic Mineral Sand",
+        "Small Pile of Granitic Mineral Sand",
+        "Granitic Mineral Sand",
+        "Raw Basaltic Mineral Sand",
+        "Rich Raw Basaltic Mineral Sand",
+        "Poor Raw Basaltic Mineral Sand",
+        "Tiny Pile of Basaltic Mineral Sand",
+        "Small Pile of Basaltic Mineral Sand",
+        "Basaltic Mineral Sand",
+        "Raw Iron Bloom",
+        "Refined Iron Bloom"
+      ]
+    },
+    "nickel": {
+      "upsert": [
+        {
+          "name": "Normal Garnierite",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Garnierite",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Garnierite",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Pentlandite",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Pentlandite",
+          "yield": 40,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Pentlandite",
+          "yield": 19,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Pentlandite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Pentlandite Dust",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Pentlandite Dust",
+          "yield": 121,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Impure Pile of Nickel Dust",
+        "Crushed Nickel Ore",
+        "Raw Garnierite",
+        "Rich Raw Garnierite",
+        "Poor Raw Garnierite",
+        "Impure Pile of Garnierite Dust",
+        "Crushed Garnierite Ore"
+      ],
+      "order": [
+        "Raw Nickel",
+        "Rich Raw Nickel",
+        "Poor Raw Nickel",
+        "Tiny Pile of Nickel Dust",
+        "Small Pile of Nickel Dust",
+        "Normal Garnierite",
+        "Rich Garnierite",
+        "Poor Garnierite",
+        "Tiny Pile of Garnierite Dust",
+        "Small Pile of Garnierite Dust",
+        "Garnierite Dust",
+        "Raw Pentlandite",
+        "Rich Raw Pentlandite",
+        "Poor Raw Pentlandite",
+        "Tiny Pile of Pentlandite Dust",
+        "Small Pile of Pentlandite Dust",
+        "Pentlandite Dust"
+      ]
+    },
+    "redstone": {
+      "remove": [
+        "Impure Pile of Redstone Dust",
+        "Crushed Redstone Ore"
+      ]
+    },
+    "silver": {
+      "upsert": [
+        {
+          "name": "Normal Native Silver",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Native Silver",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Native Silver",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Raw Silver",
+        "Rich Raw Silver",
+        "Poor Raw Silver",
+        "Impure Pile of Silver Dust",
+        "Crushed Silver Ore"
+      ],
+      "order": [
+        "Normal Native Silver",
+        "Rich Native Silver",
+        "Poor Native Silver",
+        "Tiny Pile of Silver Dust",
+        "Small Pile of Silver Dust"
+      ]
+    },
+    "tin": {
+      "upsert": [
+        {
+          "name": "Normal Cassiterite",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Cassiterite",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Cassiterite",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Ground Cassiterite Sand",
+          "yield": 68,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Impure Pile of Tin Dust",
+        "Crushed Tin Ore",
+        "Raw Cassiterite",
+        "Rich Raw Cassiterite",
+        "Poor Raw Cassiterite",
+        "Cassiterite Dust",
+        "Impure Pile of Cassiterite Dust",
+        "Crushed Cassiterite Ore",
+        "Impure Pile of Cassiterite Sand Dust"
+      ],
+      "order": [
+        "Raw Tin",
+        "Rich Raw Tin",
+        "Poor Raw Tin",
+        "Tiny Pile of Tin Dust",
+        "Small Pile of Tin Dust",
+        "Normal Cassiterite",
+        "Rich Cassiterite",
+        "Poor Cassiterite",
+        "Tiny Pile of Cassiterite Dust",
+        "Small Pile of Cassiterite Dust",
+        "Raw Cassiterite Sand",
+        "Rich Raw Cassiterite Sand",
+        "Poor Raw Cassiterite Sand",
+        "Tiny Pile of Cassiterite Sand",
+        "Small Pile of Cassiterite Sand",
+        "Cassiterite Sand",
+        "Ground Cassiterite Sand"
+      ]
+    },
+    "zinc": {
+      "upsert": [
+        {
+          "name": "Normal Sphalerite",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Sphalerite",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Sphalerite",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ],
+      "remove": [
+        "Raw Sphalerite",
+        "Rich Raw Sphalerite",
+        "Poor Raw Sphalerite",
+        "Impure Pile of Sphalerite Dust",
+        "Crushed Sphalerite Ore"
+      ],
+      "order": [
+        "Normal Sphalerite",
+        "Rich Sphalerite",
+        "Poor Sphalerite",
+        "Tiny Pile of Sphalerite Dust",
+        "Small Pile of Sphalerite Dust",
+        "Sphalerite Dust",
+        "Tiny Pile of Zinc Dust",
+        "Small Pile of Zinc Dust"
+      ]
+    }
+  },
+  "outputs": {
+    "alloys": {
+      "upsert": [
+        {
+          "name": "brass",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "bronze",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "black_bronze",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "bismuth_bronze",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "black_steel",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "red_alloy",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "red_steel",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "rose_gold",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "sterling_silver",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "tin_alloy",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "weak_blue_steel",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "weak_steel",
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "base": "1.20.x_0.13.18",
+  "minerals": {
+    "aluminium_silicate": {
+      "upsert": [
+        {
+          "name": "Raw Alunite",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Alunite",
+          "yield": 4,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Alunite",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Alunite Dust",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Alunite Dust",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Alunite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Zeolite",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Zeolite",
+          "yield": 4,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Zeolite",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Zeolite Dust",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Zeolite Dust",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Zeolite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    }
+  }
+}

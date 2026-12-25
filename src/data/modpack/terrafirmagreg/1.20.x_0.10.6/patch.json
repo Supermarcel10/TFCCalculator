@@ -1,0 +1,634 @@
+{
+  "base": "1.20.x_0.10.5",
+  "minerals": {
+    "aluminium_silicate": {
+      "upsert": [
+        {
+          "name": "Raw Kyanite",
+          "yield": 33,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Kyanite",
+          "yield": 45,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Kyanite",
+          "yield": 22,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Kyanite Dust",
+          "yield": 14,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Kyanite Dust",
+          "yield": 33,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Kyanite Dust",
+          "yield": 136,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Mica",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Mica",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Mica",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Mica Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Mica Dust",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Mica Dust",
+          "yield": 129,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Pollucite",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Pollucite",
+          "yield": 40,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Pollucite",
+          "yield": 19,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Pollucite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Pollucite Dust",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Pollucite Dust",
+          "yield": 121,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Spodumene",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Spodumene",
+          "yield": 40,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Spodumene",
+          "yield": 19,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Spodumene Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Spodumene Dust",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Spodumene Dust",
+          "yield": 121,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    },
+    "cobalt": {
+      "upsert": [
+        {
+          "name": "Raw Cobalt",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Cobalt",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Cobalt",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Cobalt Dust",
+          "yield": 16,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Cobalt Dust",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    },
+    "cobalt_brass": {
+      "upsert": [
+        {
+          "name": "Tiny Pile of Cobalt Brass Dust",
+          "yield": 16,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Cobalt Brass Dust",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    },
+    "cobaltite": {
+      "upsert": [
+        {
+          "name": "Raw Cobaltite",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Cobaltite",
+          "yield": 40,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Cobaltite",
+          "yield": 19,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Cobaltite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Cobaltite Dust",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Cobaltite Dust",
+          "yield": 121,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    },
+    "iron": {
+      "upsert": [
+        {
+          "name": "Pyrite Powder",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Limonite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Small Pile of Limonite Dust",
+          "yield": 31,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Limonite Dust",
+          "yield": 129,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery"
+          ]
+        }
+      ],
+      "remove": [
+        "Tiny Pile of Yellow Limonite Dust",
+        "Small Pile of Yellow Limonite Dust",
+        "Yellow Limonite Dust"
+      ],
+      "order": [
+        "Raw Iron",
+        "Rich Raw Iron",
+        "Poor Raw Iron",
+        "Tiny Pile of Iron Dust",
+        "Small Pile of Iron Dust",
+        "Tiny Pile of Wrought Iron Dust",
+        "Small Pile of Wrought Iron Dust",
+        "Normal Hematite",
+        "Rich Hematite",
+        "Poor Hematite",
+        "Tiny Pile of Hematite Dust",
+        "Small Pile of Hematite Dust",
+        "Hematite Dust",
+        "Pyrite Powder",
+        "Raw Pyrite",
+        "Rich Raw Pyrite",
+        "Poor Raw Pyrite",
+        "Tiny Pile of Pyrite Dust",
+        "Small Pile of Pyrite Dust",
+        "Pyrite Dust",
+        "Raw Goethite",
+        "Rich Raw Goethite",
+        "Poor Raw Goethite",
+        "Tiny Pile of Goethite Dust",
+        "Small Pile of Goethite Dust",
+        "Goethite Dust",
+        "Normal Limonite",
+        "Rich Limonite",
+        "Poor Limonite",
+        "Tiny Pile of Limonite Dust",
+        "Small Pile of Limonite Dust",
+        "Limonite Dust",
+        "Normal Magnetite",
+        "Rich Magnetite",
+        "Poor Magnetite",
+        "Tiny Pile of Magnetite Dust",
+        "Small Pile of Magnetite Dust",
+        "Magnetite Dust",
+        "Raw Granitic Mineral Sand",
+        "Rich Raw Granitic Mineral Sand",
+        "Poor Raw Granitic Mineral Sand",
+        "Tiny Pile of Granitic Mineral Sand",
+        "Small Pile of Granitic Mineral Sand",
+        "Granitic Mineral Sand",
+        "Raw Basaltic Mineral Sand",
+        "Rich Raw Basaltic Mineral Sand",
+        "Poor Raw Basaltic Mineral Sand",
+        "Tiny Pile of Basaltic Mineral Sand",
+        "Small Pile of Basaltic Mineral Sand",
+        "Basaltic Mineral Sand",
+        "Raw Iron Bloom",
+        "Refined Iron Bloom"
+      ]
+    },
+    "lead": {
+      "upsert": [
+        {
+          "name": "Raw Lead",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Lead",
+          "yield": 48,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Lead",
+          "yield": 24,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Lead Dust",
+          "yield": 16,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Lead Dust",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Galena",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Galena",
+          "yield": 40,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Galena",
+          "yield": 19,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Galena Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Galena Dust",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Galena Dust",
+          "yield": 121,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "metals": {
+      "upsert": [
+        {
+          "name": "cobalt",
+          "default": [
+            "ingot"
+          ]
+        },
+        {
+          "name": "lead",
+          "default": [
+            "ingot",
+            "nugget",
+            "dust"
+          ]
+        },
+        {
+          "name": "aluminium_silicate",
+          "default": [
+            "ingot",
+            "nugget",
+            "dust"
+          ]
+        }
+      ],
+      "order": [
+        "cobalt",
+        "lead",
+        "aluminium_silicate",
+        "bismuth",
+        "copper",
+        "gold",
+        "iron",
+        "nickel",
+        "redstone",
+        "silver",
+        "steel",
+        "tin",
+        "zinc"
+      ]
+    },
+    "alloys": {
+      "upsert": [
+        {
+          "name": "brass",
+          "components": [
+            {
+              "mineral": "copper",
+              "min": 70.0,
+              "max": 80.0
+            },
+            {
+              "mineral": "zinc",
+              "min": 20.0,
+              "max": 30.0
+            }
+          ]
+        },
+        {
+          "name": "bronze",
+          "components": [
+            {
+              "mineral": "copper",
+              "min": 70.0,
+              "max": 80.0
+            },
+            {
+              "mineral": "tin",
+              "min": 20.0,
+              "max": 30.0
+            }
+          ]
+        },
+        {
+          "name": "potin",
+          "components": [
+            {
+              "mineral": "copper",
+              "min": 63.0,
+              "max": 69.0
+            },
+            {
+              "mineral": "tin",
+              "min": 19.0,
+              "max": 25.0
+            },
+            {
+              "mineral": "lead",
+              "min": 8.0,
+              "max": 14.0
+            }
+          ],
+          "default": [
+            "ingot"
+          ]
+        },
+        {
+          "name": "cobalt_brass",
+          "components": [
+            {
+              "mineral": "brass",
+              "min": 74.0,
+              "max": 81.0
+            },
+            {
+              "mineral": "cobalt",
+              "min": 8.0,
+              "max": 14.0
+            },
+            {
+              "mineral": "aluminium_silicate",
+              "min": 8.0,
+              "max": 14.0
+            }
+          ],
+          "default": [
+            "ingot"
+          ]
+        }
+      ]
+    }
+  }
+}

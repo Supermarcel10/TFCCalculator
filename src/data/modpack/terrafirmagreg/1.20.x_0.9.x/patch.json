@@ -1,0 +1,161 @@
+{
+  "base": "1.20.x_0.7.19",
+  "minerals": {
+    "copper": {
+      "upsert": [
+        {
+          "name": "Raw Chalcopyrite",
+          "yield": 30
+        },
+        {
+          "name": "Rich Raw Chalcopyrite",
+          "yield": 40
+        },
+        {
+          "name": "Poor Raw Chalcopyrite",
+          "yield": 19
+        },
+        {
+          "name": "Small Pile of Chalcopyrite Dust",
+          "yield": 30
+        },
+        {
+          "name": "Chalcopyrite Dust",
+          "yield": 121
+        },
+        {
+          "name": "Impure Pile of Chalcopyrite Dust",
+          "yield": 68
+        },
+        {
+          "name": "Crushed Chalcopyrite Ore",
+          "yield": 68
+        }
+      ]
+    },
+    "iron": {
+      "upsert": [
+        {
+          "name": "Raw Goethite",
+          "yield": 31
+        },
+        {
+          "name": "Rich Raw Goethite",
+          "yield": 42
+        },
+        {
+          "name": "Poor Raw Goethite",
+          "yield": 21
+        },
+        {
+          "name": "Small Pile of Goethite Dust",
+          "yield": 31
+        },
+        {
+          "name": "Goethite Dust",
+          "yield": 129
+        },
+        {
+          "name": "Impure Pile of Goethite Dust",
+          "yield": 72
+        },
+        {
+          "name": "Crushed Goethite Ore",
+          "yield": 72
+        }
+      ]
+    },
+    "nickel": {
+      "upsert": [
+        {
+          "name": "Raw Garnierite",
+          "yield": 36
+        },
+        {
+          "name": "Rich Raw Garnierite",
+          "yield": 48
+        },
+        {
+          "name": "Poor Raw Garnierite",
+          "yield": 24
+        },
+        {
+          "name": "Tiny Pile of Garnierite Dust",
+          "yield": 16
+        },
+        {
+          "name": "Small Pile of Garnierite Dust",
+          "yield": 36
+        },
+        {
+          "name": "Garnierite Dust",
+          "yield": 144
+        },
+        {
+          "name": "Impure Pile of Garnierite Dust",
+          "yield": 80
+        },
+        {
+          "name": "Crushed Garnierite Ore",
+          "yield": 80
+        }
+      ]
+    },
+    "tin": {
+      "upsert": [
+        {
+          "name": "Raw Cassiterite",
+          "yield": 36
+        },
+        {
+          "name": "Rich Raw Cassiterite",
+          "yield": 48
+        },
+        {
+          "name": "Poor Raw Cassiterite",
+          "yield": 24
+        },
+        {
+          "name": "Raw Cassiterite Sand",
+          "yield": 30
+        },
+        {
+          "name": "Rich Raw Cassiterite Sand",
+          "yield": 40
+        },
+        {
+          "name": "Poor Raw Cassiterite Sand",
+          "yield": 19
+        },
+        {
+          "name": "Impure Pile of Cassiterite Sand Dust",
+          "yield": 68
+        },
+        {
+          "name": "Tiny Pile of Cassiterite Sand",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Cassiterite Sand",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Cassiterite Sand",
+          "yield": 121,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    }
+  }
+}

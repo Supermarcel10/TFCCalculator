@@ -1,0 +1,209 @@
+{
+  "base": "1.20.x_0.11.17",
+  "minerals": {
+    "iron": {
+      "upsert": [
+        {
+          "name": "Raw Vanadium Magnetite",
+          "yield": 28,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Rich Raw Vanadium Magnetite",
+          "yield": 37,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Poor Raw Vanadium Magnetite",
+          "yield": 18,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Vanadium Magnetite Dust",
+          "yield": 12,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Small Pile of Vanadium Magnetite Dust",
+          "yield": 28,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Vanadium Magnetite Dust",
+          "yield": 114,
+          "uses": [
+            "vessel",
+            "crucible",
+            "bloomery",
+            "blast_furnace"
+          ]
+        },
+        {
+          "name": "Raw Granitic Mineral Sand",
+          "yield": 28
+        },
+        {
+          "name": "Rich Raw Granitic Mineral Sand",
+          "yield": 37
+        },
+        {
+          "name": "Poor Raw Granitic Mineral Sand",
+          "yield": 18
+        },
+        {
+          "name": "Tiny Pile of Granitic Mineral Sand",
+          "yield": 12
+        },
+        {
+          "name": "Small Pile of Granitic Mineral Sand",
+          "yield": 28
+        },
+        {
+          "name": "Granitic Mineral Sand",
+          "yield": 114
+        },
+        {
+          "name": "Raw Basaltic Mineral Sand",
+          "yield": 28
+        },
+        {
+          "name": "Rich Raw Basaltic Mineral Sand",
+          "yield": 37
+        },
+        {
+          "name": "Poor Raw Basaltic Mineral Sand",
+          "yield": 18
+        },
+        {
+          "name": "Tiny Pile of Basaltic Mineral Sand",
+          "yield": 12
+        },
+        {
+          "name": "Small Pile of Basaltic Mineral Sand",
+          "yield": 28
+        },
+        {
+          "name": "Basaltic Mineral Sand",
+          "yield": 114
+        }
+      ],
+      "order": [
+        "Raw Iron",
+        "Rich Raw Iron",
+        "Poor Raw Iron",
+        "Tiny Pile of Iron Dust",
+        "Small Pile of Iron Dust",
+        "Tiny Pile of Wrought Iron Dust",
+        "Small Pile of Wrought Iron Dust",
+        "Normal Hematite",
+        "Rich Hematite",
+        "Poor Hematite",
+        "Tiny Pile of Hematite Dust",
+        "Small Pile of Hematite Dust",
+        "Hematite Dust",
+        "Pyrite Powder",
+        "Raw Pyrite",
+        "Rich Raw Pyrite",
+        "Poor Raw Pyrite",
+        "Tiny Pile of Pyrite Dust",
+        "Small Pile of Pyrite Dust",
+        "Pyrite Dust",
+        "Raw Goethite",
+        "Rich Raw Goethite",
+        "Poor Raw Goethite",
+        "Tiny Pile of Goethite Dust",
+        "Small Pile of Goethite Dust",
+        "Goethite Dust",
+        "Normal Limonite",
+        "Rich Limonite",
+        "Poor Limonite",
+        "Tiny Pile of Limonite Dust",
+        "Small Pile of Limonite Dust",
+        "Limonite Dust",
+        "Normal Magnetite",
+        "Rich Magnetite",
+        "Poor Magnetite",
+        "Tiny Pile of Magnetite Dust",
+        "Small Pile of Magnetite Dust",
+        "Magnetite Dust",
+        "Raw Vanadium Magnetite",
+        "Rich Raw Vanadium Magnetite",
+        "Poor Raw Vanadium Magnetite",
+        "Tiny Pile of Vanadium Magnetite Dust",
+        "Small Pile of Vanadium Magnetite Dust",
+        "Vanadium Magnetite Dust",
+        "Raw Granitic Mineral Sand",
+        "Rich Raw Granitic Mineral Sand",
+        "Poor Raw Granitic Mineral Sand",
+        "Tiny Pile of Granitic Mineral Sand",
+        "Small Pile of Granitic Mineral Sand",
+        "Granitic Mineral Sand",
+        "Raw Basaltic Mineral Sand",
+        "Rich Raw Basaltic Mineral Sand",
+        "Poor Raw Basaltic Mineral Sand",
+        "Tiny Pile of Basaltic Mineral Sand",
+        "Small Pile of Basaltic Mineral Sand",
+        "Basaltic Mineral Sand",
+        "Raw Iron Bloom",
+        "Refined Iron Bloom"
+      ]
+    },
+    "tin": {
+      "upsert": [
+        {
+          "name": "Raw Cassiterite Sand",
+          "yield": 28
+        },
+        {
+          "name": "Rich Raw Cassiterite Sand",
+          "yield": 37
+        },
+        {
+          "name": "Poor Raw Cassiterite Sand",
+          "yield": 18
+        },
+        {
+          "name": "Tiny Pile of Cassiterite Sand",
+          "yield": 12
+        },
+        {
+          "name": "Small Pile of Cassiterite Sand",
+          "yield": 28
+        },
+        {
+          "name": "Cassiterite Sand",
+          "yield": 114
+        },
+        {
+          "name": "Ground Cassiterite Sand",
+          "yield": 64
+        }
+      ]
+    }
+  }
+}
