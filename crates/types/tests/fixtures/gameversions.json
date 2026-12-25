@@ -3,11 +3,117 @@
     {
       "id": "terrafirmagreg",
       "displayName": "TerraFirmaGreg Modern",
+      "version": "0.13.20+",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.13.19",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.13.18",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.12.0",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.11.28",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.11.19",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.11.17",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.11.16",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
       "version": "0.10.6",
       "gameVersion": "1.20.x",
       "constants": {
         "ingot": 144,
-        "nugget": 16
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
       },
       "supported": true
     },
@@ -18,7 +124,9 @@
       "gameVersion": "1.20.x",
       "constants": {
         "ingot": 144,
-        "nugget": 16
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
       },
       "supported": true
     },
@@ -28,9 +136,12 @@
       "version": "0.10.0",
       "gameVersion": "1.20.x",
       "constants": {
-        "ingot": 144
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
       },
-      "supported": false
+      "supported": true
     },
     {
       "id": "terrafirmagreg",
@@ -38,7 +149,23 @@
       "version": "0.9.x",
       "gameVersion": "1.20.x",
       "constants": {
-        "ingot": 144
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
+      },
+      "supported": true
+    },
+    {
+      "id": "terrafirmagreg",
+      "displayName": "TerraFirmaGreg Modern",
+      "version": "0.7.19",
+      "gameVersion": "1.20.x",
+      "constants": {
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
       },
       "supported": true
     },
@@ -48,7 +175,10 @@
       "version": "0.7.x",
       "gameVersion": "1.20.x",
       "constants": {
-        "ingot": 144
+        "ingot": 144,
+        "dust": 144,
+        "nugget": 16,
+        "block": 1296
       },
       "supported": true
     }
@@ -65,7 +195,7 @@
       "supported": true
     }
   ],
-  "lastUpdated": "2025-05-23",
-  "version": "1.1.1",
+  "lastUpdated": "2026-12-25",
+  "version": "1.2.0",
   "schemaVersion": "1"
 }

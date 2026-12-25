@@ -54,7 +54,7 @@ mod tests {
         let gv: GameVersions = serde_json::from_str(json).unwrap();
 
         // Assert
-        assert_eq!(gv.modpack.len(), 5);
+        assert_eq!(gv.modpack.len(), 14);
         assert_eq!(gv.mod_.len(), 1);
         assert_eq!(gv.schema_version, "1");
 
