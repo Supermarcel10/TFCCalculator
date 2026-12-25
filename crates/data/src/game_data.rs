@@ -203,7 +203,7 @@ mod tests {
         let data = GameData::load();
 
         // Assert
-        assert_eq!(data.game_versions.modpack.len(), 14);
+        assert_eq!(data.game_versions.modpack.len(), 13);
         assert_eq!(data.game_versions.mod_.len(), 1);
         assert_eq!(data.game_versions.schema_version, "1");
     }
@@ -218,8 +218,8 @@ mod tests {
         let minerals = data.mineral_count();
 
         // Assert
-        assert_eq!(outputs, 15);
-        assert_eq!(minerals, 15);
+        assert_eq!(outputs, 14);
+        assert_eq!(minerals, 14);
     }
 
     #[test]

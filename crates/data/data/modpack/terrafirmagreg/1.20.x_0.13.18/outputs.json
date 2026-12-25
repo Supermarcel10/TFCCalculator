@@ -473,26 +473,6 @@
         "dust",
         "nugget"
       ]
-    },
-    {
-      "name": "battery_alloy",
-      "components": [
-        {
-          "mineral": "lead",
-          "min": 75.0,
-          "max": 85.0
-        },
-        {
-          "mineral": "tin",
-          "min": 15.0,
-          "max": 25.0
-        }
-      ],
-      "default": [
-        "ingot",
-        "dust",
-        "nugget"
-      ]
     }
   ]
 }

@@ -340,24 +340,6 @@
       ]
     }
   ],
-  "battery_alloy": [
-    {
-      "name": "Tiny Pile of Battery Alloy Dust",
-      "yield": 16,
-      "uses": [
-        "vessel",
-        "crucible"
-      ]
-    },
-    {
-      "name": "Small Pile of Battery Alloy Dust",
-      "yield": 36,
-      "uses": [
-        "vessel",
-        "crucible"
-      ]
-    }
-  ],
   "bismuth": [
     {
       "name": "Normal Bismuthinite",
