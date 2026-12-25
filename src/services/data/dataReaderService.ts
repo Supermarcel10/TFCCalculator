@@ -3,9 +3,11 @@ import path from "path";
 import {promises as fs} from "fs";
 import {Mineral, SmeltingOutput} from "@/types";
 import {DataServiceError} from "@/services/data/dataMapperService";
+import {PatchResolutionError, ResolvedVersionData, resolveVersionData} from "@/services/data/patchResolver";
 
 
-// TODO: Look into making outputs.json more streamlined to prevent double the work in a lot of these cases
+// Resolved (post-patch) shapes; on disk a version folder holds either
+// these files in full or a patch.json against a previous version.
 interface OutputJSON {
 	metals : SmeltingOutput[];
 	alloys : SmeltingOutput[];
@@ -26,8 +28,10 @@ export class DataReaderService implements IDataReaderService {
 	private static readonly READ_OPTIONS = "utf-8";
 
 	private static readonly GAME_VERSIONS_FILE_NAME : string = "gameversions.json";
-	private static readonly OUTPUT_FILE_NAME : string = "outputs.json";
-	private static readonly MINERALS_FILE_NAME : string = "minerals.json";
+
+	// Resolved version data is immutable for the process lifetime; callers
+	// receive a deep clone so they cannot mutate the cached copy.
+	private static readonly resolvedCache = new Map<string, Promise<ResolvedVersionData<MineralsJSON, OutputJSON>>>();
 
 
 	async getGameVersionsJSON() : Promise<GameVersions> {
@@ -43,33 +47,63 @@ export class DataReaderService implements IDataReaderService {
 	}
 
 	async getOutputsJSON(params : RouteParams) : Promise<OutputJSON> {
-		const filePath = path.join(
-				DataReaderService.MAIN_PATH,
-				params.type,
-				params.id,
-				params.version,
-				DataReaderService.OUTPUT_FILE_NAME
-		);
-
-		return this.safeReadJSON<OutputJSON>(
-      filePath,
-      `Output data for ${params.type}/${params.id}/${params.version}`
-		);
+		const resolved = await this.resolveVersionData(params);
+		return DataReaderService.deepClone(resolved.outputs);
 	}
 
 	async getMineralsJSON(params : RouteParams) : Promise<MineralsJSON> {
-		const filePath = path.join(
-				DataReaderService.MAIN_PATH,
-				params.type,
-				params.id,
-				params.version,
-				DataReaderService.MINERALS_FILE_NAME
-		);
+		const resolved = await this.resolveVersionData(params);
+		return DataReaderService.deepClone(resolved.minerals);
+	}
 
-		return this.safeReadJSON<MineralsJSON>(
-      filePath,
-      `Mineral data for ${params.type}/${params.id}/${params.version}`
+	private resolveVersionData(params : RouteParams) : Promise<ResolvedVersionData<MineralsJSON, OutputJSON>> {
+		const cacheKey = `${params.type}/${params.id}/${params.version}`;
+		const cached = DataReaderService.resolvedCache.get(cacheKey);
+		if (cached) {
+			return cached;
+		}
+
+		const promise = resolveVersionData<MineralsJSON, OutputJSON>(
+			(folder, fileName) => this.loadVersionFile(params, folder, fileName),
+			params.version
+		).catch(error => {
+			DataReaderService.resolvedCache.delete(cacheKey);
+			if (error instanceof PatchResolutionError) {
+				throw new DataServiceError(
+					500,
+					`Failed to resolve version data for ${cacheKey}: ${error.message}`,
+					error
+				);
+			}
+			throw error;
+		});
+		DataReaderService.resolvedCache.set(cacheKey, promise);
+		return promise;
+	}
+
+	private async loadVersionFile(params : RouteParams, folder : string, fileName : string) : Promise<unknown | null> {
+		const filePath = path.join(
+			DataReaderService.MAIN_PATH,
+			params.type,
+			params.id,
+			folder,
+			fileName
 		);
+		try {
+			return await this.safeReadJSON<unknown>(
+				filePath,
+				`Version data file ${filePath}`
+			);
+		} catch (error) {
+			if (error instanceof DataServiceError && error.status === 404) {
+				return null;
+			}
+			throw error;
+		}
+	}
+
+	private static deepClone<T>(value : T) : T {
+		return JSON.parse(JSON.stringify(value)) as T;
 	}
 
 	private async safeReadJSON<T>(

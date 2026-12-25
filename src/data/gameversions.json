@@ -42,19 +42,6 @@
     {
       "id": "terrafirmagreg",
       "displayName": "TerraFirmaGreg Modern",
-      "version": "0.11.28",
-      "gameVersion": "1.20.x",
-      "constants": {
-        "ingot": 144,
-        "dust": 144,
-        "nugget": 16,
-        "block": 1296
-      },
-      "supported": true
-    },
-    {
-      "id": "terrafirmagreg",
-      "displayName": "TerraFirmaGreg Modern",
       "version": "0.11.19",
       "gameVersion": "1.20.x",
       "constants": {
@@ -183,6 +170,6 @@
     }
   ],
   "lastUpdated": "2026-12-25",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "schemaVersion": "1"
 }

@@ -1,0 +1,81 @@
+{
+  "base": "1.20.x_0.10.6",
+  "minerals": {
+    "aluminium_silicate": {
+      "upsert": [
+        {
+          "name": "Raw Mica",
+          "yield": 13
+        },
+        {
+          "name": "Rich Raw Mica",
+          "yield": 18
+        },
+        {
+          "name": "Poor Raw Mica",
+          "yield": 9
+        },
+        {
+          "name": "Tiny Pile of Mica Dust",
+          "yield": 5
+        },
+        {
+          "name": "Small Pile of Mica Dust",
+          "yield": 13
+        },
+        {
+          "name": "Mica Dust",
+          "yield": 57
+        },
+        {
+          "name": "Raw Pollucite",
+          "yield": 8
+        },
+        {
+          "name": "Rich Raw Pollucite",
+          "yield": 12
+        },
+        {
+          "name": "Poor Raw Pollucite",
+          "yield": 6
+        },
+        {
+          "name": "Tiny Pile of Pollucite Dust",
+          "yield": 4
+        },
+        {
+          "name": "Small Pile of Pollucite Dust",
+          "yield": 8
+        },
+        {
+          "name": "Pollucite Dust",
+          "yield": 36
+        },
+        {
+          "name": "Raw Spodumene",
+          "yield": 10
+        },
+        {
+          "name": "Rich Raw Spodumene",
+          "yield": 13
+        },
+        {
+          "name": "Poor Raw Spodumene",
+          "yield": 6
+        },
+        {
+          "name": "Tiny Pile of Spodumene Dust",
+          "yield": 4
+        },
+        {
+          "name": "Small Pile of Spodumene Dust",
+          "yield": 10
+        },
+        {
+          "name": "Spodumene Dust",
+          "yield": 42
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "base": "1.20.x_0.10.0",
+  "outputs": {
+    "alloys": {
+      "upsert": [
+        {
+          "name": "invar",
+          "components": [
+            {
+              "mineral": "nickel",
+              "min": 60.0,
+              "max": 70.0
+            },
+            {
+              "mineral": "iron",
+              "min": 30.0,
+              "max": 40.0
+            }
+          ],
+          "default": [
+            "ingot"
+          ]
+        }
+      ]
+    }
+  }
+}
