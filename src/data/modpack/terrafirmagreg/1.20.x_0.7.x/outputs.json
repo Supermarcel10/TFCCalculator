@@ -188,13 +188,13 @@
       "components": [
         {
           "mineral": "copper",
-          "min": 75.0,
-          "max": 85.0
+          "min": 15.0,
+          "max": 25.0
         },
         {
           "mineral": "redstone",
-          "min": 15.0,
-          "max": 25.0
+          "min": 75.0,
+          "max": 85.0
         }
       ],
       "default": [
@@ -298,8 +298,8 @@
       "components": [
         {
           "mineral": "steel",
-          "min": 30.0,
-          "max": 35.0
+          "min": 20.0,
+          "max": 25.0
         },
         {
           "mineral": "black_steel",

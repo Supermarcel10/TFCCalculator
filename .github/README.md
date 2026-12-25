@@ -23,7 +23,7 @@ This calculator streamlines the process of determining optimal metal ratios, sav
 
 ## ⚙️ Support
 At present the calculator supports:
-- **TerraFirmaGreg 1.20.x** - Up to date with version 0.10.5
+- **TerraFirmaGreg Modern 1.20.x** - Versions 0.7.x to 0.13.20+ (per-version datasets at each data breakpoint)
 - **TerraFirmaCraft 1.20.1** - Up to date with version 3.2.12
 
 **Further support for TerraFirmaGreg 1.12.x and custom import/export is planned for future releases!**
