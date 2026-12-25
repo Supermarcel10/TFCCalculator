@@ -243,17 +243,17 @@ fn resolve_version(
         };
         let mut resolved = resolve_version(folders, &base_key, seen)?;
 
-        if let Some(minerals_patch) = &patch.minerals {
-            if let Err(e) = apply_minerals_patch(&mut resolved.minerals, minerals_patch) {
-                tracing::warn!(key = ?key, error = %e, "failed to apply minerals patch, skipping");
-                return None;
-            }
+        if let Some(minerals_patch) = &patch.minerals
+            && let Err(e) = apply_minerals_patch(&mut resolved.minerals, minerals_patch)
+        {
+            tracing::warn!(key = ?key, error = %e, "failed to apply minerals patch, skipping");
+            return None;
         }
-        if let Some(outputs_patch) = &patch.outputs {
-            if let Err(e) = apply_outputs_patch(&mut resolved.outputs, outputs_patch) {
-                tracing::warn!(key = ?key, error = %e, "failed to apply outputs patch, skipping");
-                return None;
-            }
+        if let Some(outputs_patch) = &patch.outputs
+            && let Err(e) = apply_outputs_patch(&mut resolved.outputs, outputs_patch)
+        {
+            tracing::warn!(key = ?key, error = %e, "failed to apply outputs patch, skipping");
+            return None;
         }
 
         return Some(resolved);
