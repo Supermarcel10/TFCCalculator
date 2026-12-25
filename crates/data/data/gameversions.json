@@ -3,7 +3,7 @@
     {
       "id": "terrafirmagreg",
       "displayName": "TerraFirmaGreg Modern",
-      "version": "0.10.6+",
+      "version": "0.10.6",
       "gameVersion": "1.20.x",
       "constants": {
         "ingot": 144,

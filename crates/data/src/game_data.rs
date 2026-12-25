@@ -242,7 +242,7 @@ mod tests {
         let data = GameData::load();
 
         // Act
-        let version = data.find_version(VersionType::Modpack, "terrafirmagreg", "0.10.6+");
+        let version = data.find_version(VersionType::Modpack, "terrafirmagreg", "0.10.6");
 
         // Assert
         let v = version.unwrap();
