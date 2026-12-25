@@ -6,14 +6,17 @@
  * files (a chain base) or a single `patch.json` whose `base` points at
  * the previous version folder. Patches apply removals first, then
  * merge-upserts keyed by entry `name` (fields present in the upsert
- * replace, absent fields are inherited, arrays replace wholesale),
- * then an optional explicit `order` reorders the entries.
+ * replace, absent fields are inherited, arrays replace wholesale).
+ *
+ * Entry order within a group is not encoded in the patch: removals drop
+ * entries in place and upserts append new names to the end. Canonical
+ * (deterministic) ordering of entries is intentionally left to a later
+ * concern and is not part of this format.
  */
 
 export interface EntryPatch {
 	upsert?: Array<Record<string, unknown>>;
 	remove?: string[];
-	order?: string[];
 }
 
 export interface VersionPatchOutputs {
@@ -61,17 +64,6 @@ function applyEntryPatch<T extends {name: string}>(entries: T[], patch: EntryPat
 		} else {
 			result.push(upsert as T);
 		}
-	}
-
-	if (patch.order) {
-		const byName = new Map(result.map(entry => [entry.name, entry]));
-		const listed = new Set(patch.order);
-		if (byName.size !== listed.size || [...byName.keys()].some(name => !listed.has(name))) {
-			throw new PatchResolutionError(
-				`Order in ${context} does not match the patched entries`
-			);
-		}
-		result = patch.order.map(name => byName.get(name) as T);
 	}
 
 	return result;

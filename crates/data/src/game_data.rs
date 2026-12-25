@@ -187,8 +187,6 @@ struct EntryPatch {
     upsert: Option<Vec<serde_json::Value>>,
     #[serde(default)]
     remove: Option<Vec<String>>,
-    #[serde(default)]
-    order: Option<Vec<String>>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -305,21 +303,6 @@ fn apply_entry_patch(
                 entries.push(upsert.clone());
             }
         }
-    }
-
-    if let Some(order) = &patch.order {
-        let mut by_name: HashMap<String, serde_json::Value> = HashMap::new();
-        for entry in entries.drain(..) {
-            if let Some(name) = entry.get("name").and_then(|n| n.as_str()) {
-                by_name.insert(name.to_string(), entry);
-            }
-        }
-        if by_name.len() != order.len() || order.iter().any(|n| !by_name.contains_key(n)) {
-            return Err(format!(
-                "order in {context} does not match the patched entries"
-            ));
-        }
-        *entries = order.iter().filter_map(|n| by_name.remove(n)).collect();
     }
 
     Ok(())

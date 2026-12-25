@@ -34,13 +34,6 @@
         "Poor Raw Bismuth",
         "Impure Pile of Bismuth Dust",
         "Crushed Bismuth Ore"
-      ],
-      "order": [
-        "Normal Bismuthinite",
-        "Rich Bismuthinite",
-        "Poor Bismuthinite",
-        "Tiny Pile of Bismuth Dust",
-        "Small Pile of Bismuth Dust"
       ]
     },
     "black_steel": {
@@ -242,43 +235,6 @@
         "Poor Raw Malachite",
         "Impure Pile of Malachite Dust",
         "Crushed Malachite Ore"
-      ],
-      "order": [
-        "Normal Tetrahedrite",
-        "Rich Tetrahedrite",
-        "Poor Tetrahedrite",
-        "Tiny Pile of Tetrahedrite Dust",
-        "Small Pile of Tetrahedrite Dust",
-        "Tetrahedrite Dust",
-        "Normal Native Copper",
-        "Rich Native Copper",
-        "Poor Native Copper",
-        "Tiny Pile of Copper Dust",
-        "Small Pile of Copper Dust",
-        "Raw Chalcopyrite",
-        "Rich Raw Chalcopyrite",
-        "Poor Raw Chalcopyrite",
-        "Tiny Pile of Chalcopyrite Dust",
-        "Small Pile of Chalcopyrite Dust",
-        "Chalcopyrite Dust",
-        "Normal Malachite",
-        "Rich Malachite",
-        "Poor Malachite",
-        "Tiny Pile of Malachite Dust",
-        "Small Pile of Malachite Dust",
-        "Malachite Dust",
-        "Raw Bornite",
-        "Rich Raw Bornite",
-        "Poor Raw Bornite",
-        "Tiny Pile of Bornite Dust",
-        "Small Pile of Bornite Dust",
-        "Bornite Dust",
-        "Raw Chalcocite",
-        "Rich Raw Chalcocite",
-        "Poor Raw Chalcocite",
-        "Tiny Pile of Chalcocite Dust",
-        "Small Pile of Chalcocite Dust",
-        "Chalcocite Dust"
       ]
     },
     "gold": {
@@ -314,13 +270,6 @@
         "Poor Raw Gold",
         "Impure Pile of Gold Dust",
         "Crushed Gold Ore"
-      ],
-      "order": [
-        "Normal Native Gold",
-        "Rich Native Gold",
-        "Poor Native Gold",
-        "Tiny Pile of Gold Dust",
-        "Small Pile of Gold Dust"
       ]
     },
     "iron": {
@@ -592,59 +541,6 @@
         "Poor Raw Yellow Limonite",
         "Impure Pile of Yellow Limonite Dust",
         "Crushed Yellow Limonite Ore"
-      ],
-      "order": [
-        "Raw Iron",
-        "Rich Raw Iron",
-        "Poor Raw Iron",
-        "Tiny Pile of Iron Dust",
-        "Small Pile of Iron Dust",
-        "Tiny Pile of Wrought Iron Dust",
-        "Small Pile of Wrought Iron Dust",
-        "Normal Hematite",
-        "Rich Hematite",
-        "Poor Hematite",
-        "Tiny Pile of Hematite Dust",
-        "Small Pile of Hematite Dust",
-        "Hematite Dust",
-        "Raw Pyrite",
-        "Rich Raw Pyrite",
-        "Poor Raw Pyrite",
-        "Tiny Pile of Pyrite Dust",
-        "Small Pile of Pyrite Dust",
-        "Pyrite Dust",
-        "Raw Goethite",
-        "Rich Raw Goethite",
-        "Poor Raw Goethite",
-        "Tiny Pile of Goethite Dust",
-        "Small Pile of Goethite Dust",
-        "Goethite Dust",
-        "Normal Limonite",
-        "Rich Limonite",
-        "Poor Limonite",
-        "Tiny Pile of Yellow Limonite Dust",
-        "Small Pile of Yellow Limonite Dust",
-        "Yellow Limonite Dust",
-        "Normal Magnetite",
-        "Rich Magnetite",
-        "Poor Magnetite",
-        "Tiny Pile of Magnetite Dust",
-        "Small Pile of Magnetite Dust",
-        "Magnetite Dust",
-        "Raw Granitic Mineral Sand",
-        "Rich Raw Granitic Mineral Sand",
-        "Poor Raw Granitic Mineral Sand",
-        "Tiny Pile of Granitic Mineral Sand",
-        "Small Pile of Granitic Mineral Sand",
-        "Granitic Mineral Sand",
-        "Raw Basaltic Mineral Sand",
-        "Rich Raw Basaltic Mineral Sand",
-        "Poor Raw Basaltic Mineral Sand",
-        "Tiny Pile of Basaltic Mineral Sand",
-        "Small Pile of Basaltic Mineral Sand",
-        "Basaltic Mineral Sand",
-        "Raw Iron Bloom",
-        "Refined Iron Bloom"
       ]
     },
     "nickel": {
@@ -730,25 +626,6 @@
         "Poor Raw Garnierite",
         "Impure Pile of Garnierite Dust",
         "Crushed Garnierite Ore"
-      ],
-      "order": [
-        "Raw Nickel",
-        "Rich Raw Nickel",
-        "Poor Raw Nickel",
-        "Tiny Pile of Nickel Dust",
-        "Small Pile of Nickel Dust",
-        "Normal Garnierite",
-        "Rich Garnierite",
-        "Poor Garnierite",
-        "Tiny Pile of Garnierite Dust",
-        "Small Pile of Garnierite Dust",
-        "Garnierite Dust",
-        "Raw Pentlandite",
-        "Rich Raw Pentlandite",
-        "Poor Raw Pentlandite",
-        "Tiny Pile of Pentlandite Dust",
-        "Small Pile of Pentlandite Dust",
-        "Pentlandite Dust"
       ]
     },
     "redstone": {
@@ -790,13 +667,6 @@
         "Poor Raw Silver",
         "Impure Pile of Silver Dust",
         "Crushed Silver Ore"
-      ],
-      "order": [
-        "Normal Native Silver",
-        "Rich Native Silver",
-        "Poor Native Silver",
-        "Tiny Pile of Silver Dust",
-        "Small Pile of Silver Dust"
       ]
     },
     "tin": {
@@ -844,25 +714,6 @@
         "Impure Pile of Cassiterite Dust",
         "Crushed Cassiterite Ore",
         "Impure Pile of Cassiterite Sand Dust"
-      ],
-      "order": [
-        "Raw Tin",
-        "Rich Raw Tin",
-        "Poor Raw Tin",
-        "Tiny Pile of Tin Dust",
-        "Small Pile of Tin Dust",
-        "Normal Cassiterite",
-        "Rich Cassiterite",
-        "Poor Cassiterite",
-        "Tiny Pile of Cassiterite Dust",
-        "Small Pile of Cassiterite Dust",
-        "Raw Cassiterite Sand",
-        "Rich Raw Cassiterite Sand",
-        "Poor Raw Cassiterite Sand",
-        "Tiny Pile of Cassiterite Sand",
-        "Small Pile of Cassiterite Sand",
-        "Cassiterite Sand",
-        "Ground Cassiterite Sand"
       ]
     },
     "zinc": {
@@ -898,16 +749,6 @@
         "Poor Raw Sphalerite",
         "Impure Pile of Sphalerite Dust",
         "Crushed Sphalerite Ore"
-      ],
-      "order": [
-        "Normal Sphalerite",
-        "Rich Sphalerite",
-        "Poor Sphalerite",
-        "Tiny Pile of Sphalerite Dust",
-        "Small Pile of Sphalerite Dust",
-        "Sphalerite Dust",
-        "Tiny Pile of Zinc Dust",
-        "Small Pile of Zinc Dust"
       ]
     }
   },

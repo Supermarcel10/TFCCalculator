@@ -81,24 +81,6 @@ describe("resolveVersionData", () => {
 		expect(resolved.outputs.alloys.map(a => a.name)).toContain("electrum");
 	});
 
-	it("reorders entries when order is given", async () => {
-		const files: FileMap = {
-			...baseFiles,
-			"v4": {
-				"patch.json": {
-					base: "v2",
-					minerals: {tin: {order: ["Cassiterite Dust", "Tiny Pile of Cassiterite Dust"]}}
-				}
-			}
-		};
-		const resolved = await resolveVersionData<Record<string, Array<{name: string}>>, never>(loaderFor(files), "v4");
-
-		expect(resolved.minerals["tin"].map(m => m.name)).toEqual([
-			"Cassiterite Dust",
-			"Tiny Pile of Cassiterite Dust"
-		]);
-	});
-
 	it("rejects a patch chain cycle", async () => {
 		const files: FileMap = {
 			"a": {"patch.json": {base: "b"}},
@@ -116,20 +98,6 @@ describe("resolveVersionData", () => {
 		const files: FileMap = {"a": {"patch.json": {minerals: {}}}};
 
 		await expect(resolveVersionData(loaderFor(files), "a")).rejects.toBeInstanceOf(PatchResolutionError);
-	});
-
-	it("rejects an order that does not match the entries", async () => {
-		const files: FileMap = {
-			...baseFiles,
-			"v4": {
-				"patch.json": {
-					base: "v1",
-					minerals: {tin: {order: ["Cassiterite Dust"]}}
-				}
-			}
-		};
-
-		await expect(resolveVersionData(loaderFor(files), "v4")).rejects.toBeInstanceOf(PatchResolutionError);
 	});
 });
 
