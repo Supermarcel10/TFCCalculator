@@ -1912,7 +1912,7 @@
     },
     {
       "name": "Normal Cassiterite",
-      "yield": 18,
+      "yield": 36,
       "uses": [
         "vessel",
         "crucible"
@@ -1920,7 +1920,7 @@
     },
     {
       "name": "Rich Cassiterite",
-      "yield": 24,
+      "yield": 48,
       "uses": [
         "vessel",
         "crucible"
@@ -1928,7 +1928,7 @@
     },
     {
       "name": "Poor Cassiterite",
-      "yield": 12,
+      "yield": 24,
       "uses": [
         "vessel",
         "crucible"
@@ -1952,7 +1952,7 @@
     },
     {
       "name": "Raw Cassiterite Sand",
-      "yield": 13,
+      "yield": 28,
       "uses": [
         "vessel",
         "crucible"
@@ -1960,7 +1960,7 @@
     },
     {
       "name": "Rich Raw Cassiterite Sand",
-      "yield": 18,
+      "yield": 37,
       "uses": [
         "vessel",
         "crucible"
@@ -1968,7 +1968,7 @@
     },
     {
       "name": "Poor Raw Cassiterite Sand",
-      "yield": 9,
+      "yield": 18,
       "uses": [
         "vessel",
         "crucible"
