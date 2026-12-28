@@ -27,10 +27,12 @@
 //! [`OutputCode::ordinal`]; emitting it over the wire is the boundary's job,
 //! not this crate's.
 
+mod chunking;
 mod error;
 mod normalization;
 mod validation;
 
+pub use chunking::{Chunk, split_all_into_chunks, split_into_chunks};
 pub use error::{CalculationStatus, OutputCode, Shortfall};
 pub use normalization::{
     InventoryEntry, NormalizedComponent, NormalizedInventory, normalize_components, normalize_key,
