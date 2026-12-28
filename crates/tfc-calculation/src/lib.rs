@@ -28,5 +28,9 @@
 //! not this crate's.
 
 mod error;
+mod normalization;
 
 pub use error::{CalculationStatus, OutputCode, Shortfall};
+pub use normalization::{
+    InventoryEntry, NormalizedComponent, NormalizedInventory, normalize_components, normalize_key,
+};
