@@ -48,7 +48,7 @@ mod tests {
     #[test]
     fn deserialize_game_versions() {
         // Arrange
-        let json = include_str!("../tests/fixtures/gameversions.json");
+        let json = include_str!("../../../src/data/gameversions.json");
 
         // Act
         let gv: GameVersions = serde_json::from_str(json).unwrap();

@@ -7,7 +7,7 @@ use tfcc_types::{
 };
 
 #[derive(RustEmbed)]
-#[folder = "data/"]
+#[folder = "../../src/data"]
 struct DataAssets;
 
 static METADATA_KEYS: &[&str] = &["lastUpdated", "version", "schemaVersion"];

@@ -5,7 +5,8 @@ target
 out
 build
 coverage
-src
+src/*
+!src/data
 test
 public
 docs
