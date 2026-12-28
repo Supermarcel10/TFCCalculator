@@ -1,27 +1,10 @@
 import {GameVersions, RouteParams} from "@/types/gameversions";
 import path from "path";
 import {promises as fs} from "fs";
-import {Mineral, SmeltingOutput} from "@/types";
-import {DataServiceError} from "@/services/data/dataMapperService";
+import {DataServiceError} from "@/services/data/dataServiceError";
+import {IDataReaderService, MineralsJSON, OutputJSON} from "@/services/data/abstract/IDataReaderService";
 import {PatchResolutionError, ResolvedVersionData, resolveVersionData} from "@/services/data/patchResolver";
 
-
-// Resolved (post-patch) shapes; on disk a version folder holds either
-// these files in full or a patch.json against a previous version.
-interface OutputJSON {
-	metals : SmeltingOutput[];
-	alloys : SmeltingOutput[];
-}
-
-interface MineralsJSON {
-	[outputName: string]: Mineral[];
-}
-
-export interface IDataReaderService {
-	getGameVersionsJSON() : Promise<GameVersions>;
-	getOutputsJSON(params : RouteParams) : Promise<OutputJSON>;
-	getMineralsJSON(params : RouteParams) : Promise<MineralsJSON>
-}
 
 export class DataReaderService implements IDataReaderService {
 	private static readonly MAIN_PATH = path.join(process.cwd(), "src", "data");
