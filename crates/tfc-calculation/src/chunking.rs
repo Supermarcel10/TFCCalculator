@@ -52,11 +52,10 @@ pub fn split_all_into_chunks(minerals: &[QuantifiedMineral], cap: u32) -> Vec<Ch
     minerals
         .iter()
         .flat_map(|quantified| {
-            let max_units_for_this_mineral = if quantified.mineral.yield_mb > 0 {
-                cap / quantified.mineral.yield_mb
-            } else {
-                0
-            };
+            // Division by a zero yield has no usable units, mirroring the
+            // TypeScript `qm.yield > 0 ? Math.floor(cap / qm.yield) : 0`.
+            let max_units_for_this_mineral =
+                cap.checked_div(quantified.mineral.yield_mb).unwrap_or(0);
             split_into_chunks(quantified, Some(max_units_for_this_mineral))
         })
         .collect()
