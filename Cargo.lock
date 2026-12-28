@@ -422,6 +422,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "tfc-calculation"
+version = "0.1.0"
+dependencies = [
+ "rstest",
+ "serde_json",
+ "tfcc-types",
+]
+
+[[package]]
 name = "tfcc-data"
 version = "0.1.0"
 dependencies = [
