@@ -1,7 +1,8 @@
 //! Rust re-implementation of the TypeScript calculation engine
 //! (`src/services/calculation`). This crate currently covers the input
-//! normalization and validation stages; the DP/search internals and the
-//! WASM boundary arrive with the dependent units.
+//! normalization, validation, chunk-splitting and per-component knapsack DP
+//! stages; the combinatorial search, strategies and the WASM boundary arrive
+//! with the dependent units.
 //!
 //! # Status model
 //!
@@ -28,11 +29,13 @@
 //! not this crate's.
 
 mod chunking;
+mod dp;
 mod error;
 mod normalization;
 mod validation;
 
 pub use chunking::{Chunk, split_all_into_chunks, split_into_chunks};
+pub use dp::ComponentDp;
 pub use error::{CalculationStatus, OutputCode, Shortfall};
 pub use normalization::{
     InventoryEntry, NormalizedComponent, NormalizedInventory, normalize_components, normalize_key,
