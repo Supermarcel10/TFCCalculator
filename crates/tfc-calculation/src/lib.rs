@@ -29,8 +29,10 @@
 
 mod error;
 mod normalization;
+mod validation;
 
 pub use error::{CalculationStatus, OutputCode, Shortfall};
 pub use normalization::{
     InventoryEntry, NormalizedComponent, NormalizedInventory, normalize_components, normalize_key,
 };
+pub use validation::validate_input;
