@@ -1,0 +1,2134 @@
+[
+  {
+    "name": "single_mineral_power_of_two",
+    "cap": 300,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron Ore",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 3
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200,
+      300
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 50,
+        "reachable": false,
+        "reconstruction": []
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 250,
+        "reachable": false,
+        "reconstruction": []
+      },
+      {
+        "target": 300,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "single_mineral_clamped_by_cap",
+    "cap": 300,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron Ore",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 5
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200,
+      300
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 300,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      },
+      {
+        "target": 250,
+        "reachable": false,
+        "reconstruction": []
+      }
+    ]
+  },
+  {
+    "name": "quirk_qty2_and_qty4_split",
+    "cap": 400,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron Ore",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 4
+      },
+      {
+        "mineral": {
+          "name": "Iron Dust",
+          "produces": "iron",
+          "yield": 50,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      }
+    ],
+    "reachable_sums": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 50,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 150,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 300,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      },
+      {
+        "target": 400,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "target": 350,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "tie_two_minerals_equal_yield",
+    "cap": 400,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron Ore",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      },
+      {
+        "mineral": {
+          "name": "Iron Dust",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200,
+      300,
+      400
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 300,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 400,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "tie_single_unit_minerals",
+    "cap": 200,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "A",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 1
+      },
+      {
+        "mineral": {
+          "name": "B",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 1
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "A",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "B",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "A",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "tie_three_equal_yield",
+    "cap": 300,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "M1",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      },
+      {
+        "mineral": {
+          "name": "M2",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      },
+      {
+        "mineral": {
+          "name": "M3",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200,
+      300
+    ],
+    "cases": [
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "M1",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "M1",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 300,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "M2",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "M1",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "tie_equal_cost_different_yields",
+    "cap": 200,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Rich",
+          "produces": "copper",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      },
+      {
+        "mineral": {
+          "name": "Poor",
+          "produces": "copper",
+          "yield": 50,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 4
+      }
+    ],
+    "reachable_sums": [
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 50,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Poor",
+              "produces": "copper",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Rich",
+              "produces": "copper",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 150,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Poor",
+              "produces": "copper",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "Rich",
+              "produces": "copper",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Rich",
+              "produces": "copper",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "zero_yield_mineral",
+    "cap": 100,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron",
+          "produces": "iron",
+          "yield": 0,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 100
+      }
+    ],
+    "reachable_sums": [
+      0
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 100,
+        "reachable": false,
+        "reconstruction": []
+      }
+    ]
+  },
+  {
+    "name": "mixed_with_zero_yield",
+    "cap": 200,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Useful",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      },
+      {
+        "mineral": {
+          "name": "Dead",
+          "produces": "iron",
+          "yield": 0,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 5
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Useful",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Useful",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 150,
+        "reachable": false,
+        "reconstruction": []
+      }
+    ]
+  },
+  {
+    "name": "output_calc_multi_mineral",
+    "cap": 500,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron Ore",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 3
+      },
+      {
+        "mineral": {
+          "name": "Iron Dust",
+          "produces": "iron",
+          "yield": 50,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 4
+      },
+      {
+        "mineral": {
+          "name": "Rich Iron",
+          "produces": "iron",
+          "yield": 200,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 2
+      }
+    ],
+    "reachable_sums": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 50,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 100,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 150,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 300,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      },
+      {
+        "target": 400,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      },
+      {
+        "target": 500,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 4
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      },
+      {
+        "target": 250,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Dust",
+              "produces": "iron",
+              "yield": 50,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          },
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "closest_alt_tetrahedrite",
+    "cap": 756,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Poor Tetrahedrite",
+          "produces": "copper",
+          "yield": 21,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 12
+      },
+      {
+        "mineral": {
+          "name": "Rich Tetrahedrite",
+          "produces": "copper",
+          "yield": 42,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 12
+      }
+    ],
+    "reachable_sums": [
+      0,
+      21,
+      42,
+      63,
+      84,
+      105,
+      126,
+      147,
+      168,
+      189,
+      210,
+      231,
+      252,
+      273,
+      294,
+      315,
+      336,
+      357,
+      378,
+      399,
+      420,
+      441,
+      462,
+      483,
+      504,
+      525,
+      546,
+      567,
+      588,
+      609,
+      630,
+      651,
+      672,
+      693,
+      714,
+      735,
+      756
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 21,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Poor Tetrahedrite",
+              "produces": "copper",
+              "yield": 21,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 42,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Poor Tetrahedrite",
+              "produces": "copper",
+              "yield": 21,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 252,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Poor Tetrahedrite",
+              "produces": "copper",
+              "yield": 21,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 12
+          }
+        ]
+      },
+      {
+        "target": 504,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Rich Tetrahedrite",
+              "produces": "copper",
+              "yield": 42,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 6
+          },
+          {
+            "mineral": {
+              "name": "Poor Tetrahedrite",
+              "produces": "copper",
+              "yield": 21,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 12
+          }
+        ]
+      },
+      {
+        "target": 756,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Rich Tetrahedrite",
+              "produces": "copper",
+              "yield": 42,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 12
+          },
+          {
+            "mineral": {
+              "name": "Poor Tetrahedrite",
+              "produces": "copper",
+              "yield": 21,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 12
+          }
+        ]
+      },
+      {
+        "target": 63,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Poor Tetrahedrite",
+              "produces": "copper",
+              "yield": 21,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "large_quantity",
+    "cap": 50000,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Iron Ore",
+          "produces": "iron",
+          "yield": 100,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 1000
+      }
+    ],
+    "reachable_sums": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000,
+      2100,
+      2200,
+      2300,
+      2400,
+      2500,
+      2600,
+      2700,
+      2800,
+      2900,
+      3000,
+      3100,
+      3200,
+      3300,
+      3400,
+      3500,
+      3600,
+      3700,
+      3800,
+      3900,
+      4000,
+      4100,
+      4200,
+      4300,
+      4400,
+      4500,
+      4600,
+      4700,
+      4800,
+      4900,
+      5000,
+      5100,
+      5200,
+      5300,
+      5400,
+      5500,
+      5600,
+      5700,
+      5800,
+      5900,
+      6000,
+      6100,
+      6200,
+      6300,
+      6400,
+      6500,
+      6600,
+      6700,
+      6800,
+      6900,
+      7000,
+      7100,
+      7200,
+      7300,
+      7400,
+      7500,
+      7600,
+      7700,
+      7800,
+      7900,
+      8000,
+      8100,
+      8200,
+      8300,
+      8400,
+      8500,
+      8600,
+      8700,
+      8800,
+      8900,
+      9000,
+      9100,
+      9200,
+      9300,
+      9400,
+      9500,
+      9600,
+      9700,
+      9800,
+      9900,
+      10000,
+      10100,
+      10200,
+      10300,
+      10400,
+      10500,
+      10600,
+      10700,
+      10800,
+      10900,
+      11000,
+      11100,
+      11200,
+      11300,
+      11400,
+      11500,
+      11600,
+      11700,
+      11800,
+      11900,
+      12000,
+      12100,
+      12200,
+      12300,
+      12400,
+      12500,
+      12600,
+      12700,
+      12800,
+      12900,
+      13000,
+      13100,
+      13200,
+      13300,
+      13400,
+      13500,
+      13600,
+      13700,
+      13800,
+      13900,
+      14000,
+      14100,
+      14200,
+      14300,
+      14400,
+      14500,
+      14600,
+      14700,
+      14800,
+      14900,
+      15000,
+      15100,
+      15200,
+      15300,
+      15400,
+      15500,
+      15600,
+      15700,
+      15800,
+      15900,
+      16000,
+      16100,
+      16200,
+      16300,
+      16400,
+      16500,
+      16600,
+      16700,
+      16800,
+      16900,
+      17000,
+      17100,
+      17200,
+      17300,
+      17400,
+      17500,
+      17600,
+      17700,
+      17800,
+      17900,
+      18000,
+      18100,
+      18200,
+      18300,
+      18400,
+      18500,
+      18600,
+      18700,
+      18800,
+      18900,
+      19000,
+      19100,
+      19200,
+      19300,
+      19400,
+      19500,
+      19600,
+      19700,
+      19800,
+      19900,
+      20000,
+      20100,
+      20200,
+      20300,
+      20400,
+      20500,
+      20600,
+      20700,
+      20800,
+      20900,
+      21000,
+      21100,
+      21200,
+      21300,
+      21400,
+      21500,
+      21600,
+      21700,
+      21800,
+      21900,
+      22000,
+      22100,
+      22200,
+      22300,
+      22400,
+      22500,
+      22600,
+      22700,
+      22800,
+      22900,
+      23000,
+      23100,
+      23200,
+      23300,
+      23400,
+      23500,
+      23600,
+      23700,
+      23800,
+      23900,
+      24000,
+      24100,
+      24200,
+      24300,
+      24400,
+      24500,
+      24600,
+      24700,
+      24800,
+      24900,
+      25000,
+      25100,
+      25200,
+      25300,
+      25400,
+      25500,
+      25600,
+      25700,
+      25800,
+      25900,
+      26000,
+      26100,
+      26200,
+      26300,
+      26400,
+      26500,
+      26600,
+      26700,
+      26800,
+      26900,
+      27000,
+      27100,
+      27200,
+      27300,
+      27400,
+      27500,
+      27600,
+      27700,
+      27800,
+      27900,
+      28000,
+      28100,
+      28200,
+      28300,
+      28400,
+      28500,
+      28600,
+      28700,
+      28800,
+      28900,
+      29000,
+      29100,
+      29200,
+      29300,
+      29400,
+      29500,
+      29600,
+      29700,
+      29800,
+      29900,
+      30000,
+      30100,
+      30200,
+      30300,
+      30400,
+      30500,
+      30600,
+      30700,
+      30800,
+      30900,
+      31000,
+      31100,
+      31200,
+      31300,
+      31400,
+      31500,
+      31600,
+      31700,
+      31800,
+      31900,
+      32000,
+      32100,
+      32200,
+      32300,
+      32400,
+      32500,
+      32600,
+      32700,
+      32800,
+      32900,
+      33000,
+      33100,
+      33200,
+      33300,
+      33400,
+      33500,
+      33600,
+      33700,
+      33800,
+      33900,
+      34000,
+      34100,
+      34200,
+      34300,
+      34400,
+      34500,
+      34600,
+      34700,
+      34800,
+      34900,
+      35000,
+      35100,
+      35200,
+      35300,
+      35400,
+      35500,
+      35600,
+      35700,
+      35800,
+      35900,
+      36000,
+      36100,
+      36200,
+      36300,
+      36400,
+      36500,
+      36600,
+      36700,
+      36800,
+      36900,
+      37000,
+      37100,
+      37200,
+      37300,
+      37400,
+      37500,
+      37600,
+      37700,
+      37800,
+      37900,
+      38000,
+      38100,
+      38200,
+      38300,
+      38400,
+      38500,
+      38600,
+      38700,
+      38800,
+      38900,
+      39000,
+      39100,
+      39200,
+      39300,
+      39400,
+      39500,
+      39600,
+      39700,
+      39800,
+      39900,
+      40000,
+      40100,
+      40200,
+      40300,
+      40400,
+      40500,
+      40600,
+      40700,
+      40800,
+      40900,
+      41000,
+      41100,
+      41200,
+      41300,
+      41400,
+      41500,
+      41600,
+      41700,
+      41800,
+      41900,
+      42000,
+      42100,
+      42200,
+      42300,
+      42400,
+      42500,
+      42600,
+      42700,
+      42800,
+      42900,
+      43000,
+      43100,
+      43200,
+      43300,
+      43400,
+      43500,
+      43600,
+      43700,
+      43800,
+      43900,
+      44000,
+      44100,
+      44200,
+      44300,
+      44400,
+      44500,
+      44600,
+      44700,
+      44800,
+      44900,
+      45000,
+      45100,
+      45200,
+      45300,
+      45400,
+      45500,
+      45600,
+      45700,
+      45800,
+      45900,
+      46000,
+      46100,
+      46200,
+      46300,
+      46400,
+      46500,
+      46600,
+      46700,
+      46800,
+      46900,
+      47000,
+      47100,
+      47200,
+      47300,
+      47400,
+      47500,
+      47600,
+      47700,
+      47800,
+      47900,
+      48000,
+      48100,
+      48200,
+      48300,
+      48400,
+      48500,
+      48600,
+      48700,
+      48800,
+      48900,
+      49000,
+      49100,
+      49200,
+      49300,
+      49400,
+      49500,
+      49600,
+      49700,
+      49800,
+      49900,
+      50000
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 5000,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 50
+          }
+        ]
+      },
+      {
+        "target": 49900,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 499
+          }
+        ]
+      },
+      {
+        "target": 50000,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 500
+          }
+        ]
+      },
+      {
+        "target": 25000,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Iron Ore",
+              "produces": "iron",
+              "yield": 100,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 250
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "unreachable_gaps",
+    "cap": 200,
+    "minerals": [
+      {
+        "mineral": {
+          "name": "Odd",
+          "produces": "tin",
+          "yield": 30,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        "quantity": 5
+      }
+    ],
+    "reachable_sums": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150
+    ],
+    "cases": [
+      {
+        "target": 0,
+        "reachable": true,
+        "reconstruction": []
+      },
+      {
+        "target": 30,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Odd",
+              "produces": "tin",
+              "yield": 30,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "target": 60,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Odd",
+              "produces": "tin",
+              "yield": 30,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "target": 45,
+        "reachable": false,
+        "reconstruction": []
+      },
+      {
+        "target": 150,
+        "reachable": true,
+        "reconstruction": [
+          {
+            "mineral": {
+              "name": "Odd",
+              "produces": "tin",
+              "yield": 30,
+              "uses": [
+                "vessel",
+                "crucible"
+              ]
+            },
+            "quantity": 5
+          }
+        ]
+      },
+      {
+        "target": 200,
+        "reachable": false,
+        "reconstruction": []
+      }
+    ]
+  }
+]

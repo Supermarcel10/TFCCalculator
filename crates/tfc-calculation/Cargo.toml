@@ -11,4 +11,5 @@ tfcc-types = { path = "../types" }
 
 [dev-dependencies]
 rstest.workspace = true
+serde.workspace = true
 serde_json.workspace = true
