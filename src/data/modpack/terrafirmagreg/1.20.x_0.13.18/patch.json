@@ -1,0 +1,91 @@
+{
+  "base": "1.20.x_0.12.0",
+  "minerals": {
+    "cupronickel": {
+      "upsert": [
+        {
+          "name": "Tiny Pile of Cupronickel Dust",
+          "yield": 16,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Cupronickel Dust",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    },
+    "electrum": {
+      "upsert": [
+        {
+          "name": "Tiny Pile of Electrum Dust",
+          "yield": 16,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Electrum Dust",
+          "yield": 36,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "alloys": {
+      "upsert": [
+        {
+          "name": "electrum",
+          "components": [
+            {
+              "mineral": "silver",
+              "min": 45.0,
+              "max": 55.0
+            },
+            {
+              "mineral": "gold",
+              "min": 45.0,
+              "max": 55.0
+            }
+          ],
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        },
+        {
+          "name": "cupronickel",
+          "components": [
+            {
+              "mineral": "copper",
+              "min": 45.0,
+              "max": 55.0
+            },
+            {
+              "mineral": "nickel",
+              "min": 45.0,
+              "max": 55.0
+            }
+          ],
+          "default": [
+            "ingot",
+            "dust",
+            "nugget"
+          ]
+        }
+      ]
+    }
+  }
+}

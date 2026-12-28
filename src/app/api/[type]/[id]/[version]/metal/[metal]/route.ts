@@ -1,8 +1,9 @@
 import {Mineral, MineralUseCase, SmeltingComponent} from "@/types";
 import {NextResponse} from "next/server";
 import {RouteParams} from "@/types/gameversions";
-import {DataMapperService, DataServiceError} from "@/services/data/dataMapperService";
+import {DataMapperService} from "@/services/data/dataMapperService";
 import {DataReaderService} from "@/services/data/dataReaderService";
+import {DataServiceError} from "@/services/data/dataServiceError";
 
 
 export interface ApiResponse {

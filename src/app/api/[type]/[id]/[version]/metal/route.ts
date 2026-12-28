@@ -1,6 +1,7 @@
 import {NextResponse} from "next/server";
-import {DataMapperService, DataServiceError} from "@/services/data/dataMapperService";
+import {DataMapperService} from "@/services/data/dataMapperService";
 import {DataReaderService} from "@/services/data/dataReaderService";
+import {DataServiceError} from "@/services/data/dataServiceError";
 
 
 interface RouteContext {

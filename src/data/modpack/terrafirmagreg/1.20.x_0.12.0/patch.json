@@ -1,0 +1,153 @@
+{
+  "base": "1.20.x_0.11.19",
+  "minerals": {
+    "aluminium_silicate": {
+      "upsert": [
+        {
+          "name": "Raw Lapis",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Lapis",
+          "yield": 4,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Lapis",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Lapis Dust",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Lapis Dust",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Lapis Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Lazurite",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Lazurite",
+          "yield": 4,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Lazurite",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Lazurite Dust",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Lazurite Dust",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Lazurite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Raw Sodalite",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Rich Raw Sodalite",
+          "yield": 4,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Poor Raw Sodalite",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Tiny Pile of Sodalite Dust",
+          "yield": 1,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Small Pile of Sodalite Dust",
+          "yield": 3,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        },
+        {
+          "name": "Sodalite Dust",
+          "yield": 13,
+          "uses": [
+            "vessel",
+            "crucible"
+          ]
+        }
+      ]
+    }
+  }
+}

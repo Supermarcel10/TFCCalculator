@@ -1,0 +1,33 @@
+{
+  "base": "1.20.x_0.7.x",
+  "minerals": {
+    "tin": {
+      "upsert": [
+        {
+          "name": "Tiny Pile of Cassiterite Dust",
+          "yield": 16
+        },
+        {
+          "name": "Small Pile of Cassiterite Dust",
+          "yield": 36
+        },
+        {
+          "name": "Cassiterite Dust",
+          "yield": 144
+        },
+        {
+          "name": "Impure Pile of Cassiterite Dust",
+          "yield": 80
+        },
+        {
+          "name": "Crushed Cassiterite Ore",
+          "yield": 80
+        },
+        {
+          "name": "Impure Pile of Cassiterite Sand Dust",
+          "yield": 60
+        }
+      ]
+    }
+  }
+}
